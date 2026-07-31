@@ -1,0 +1,16 @@
+{
+  "name": "حامد علی تو روغن",
+  "short_name": "Hamed Game",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "background_color": "#080911",
+  "theme_color": "#00f0ff",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
